@@ -57,7 +57,7 @@
 - 📫 Hvordan kontakte meg: **vpfillipi@gmail.com**
 
 - ⚡ Morsomt faktum:
-  - **Jeg er en faktisk globetrotter, snakker flere språk og liker klassisk musikk.**
+  - **Jeg er en ekte globetrotter, snakker flere språk og liker klassisk musikk.**
   - **Jeg kan flere ulike dansestiler som salsa, bachata, kizomba, forró, mambo, tango og spesielt norske folkedanser.**
   - **Å kunne forskjellige typer danser gjør det lettere å lære nye.**
   - **Det tar tid å lære og vedlikeholde disse ferdighetene på samme måte som med programmering.**
