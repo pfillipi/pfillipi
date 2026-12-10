@@ -52,7 +52,7 @@
 
 - For tiden kommer fordyper jeg meg i **Next.js**
 
-- 💬 Spør meg om **TypeScriptJS**
+- 💬 Spør meg om **TypeScript**
 
 - 📫 Hvordan kontakte meg: **vpfillipi@gmail.com**
 
