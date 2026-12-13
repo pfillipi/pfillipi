@@ -68,7 +68,4 @@
 <a href="https://discord.gg/NY-INVITASJONSKODE" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/discord.svg" alt="Discord" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Støtt meg:</h3>
-<p><a href="https://www.buymeacoffee.com/fillipi"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me a Coffee" /></a></p>
-
 <p><img align="center" src="https://streak-stats.demolab.com/?user=pfillipi" alt="GitHub-streak for pfillipi" /></p>
