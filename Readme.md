@@ -64,7 +64,6 @@
 <a href="https://fb.com/pfillipi" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="Facebook" height="30" width="40" /></a>
 <a href="https://instagram.com/vpfillipi" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="Instagram" height="30" width="40" /></a>
 <a href="https://www.youtube.com/@vonweizsacker" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg" alt="YouTube" height="30" width="40" /></a>
-<a href="https://discord.gg/NY-INVITASJONSKODE" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/discord.svg" alt="Discord" height="30" width="40" /></a>
 </p>
 
 <p><img align="center" src="https://streak-stats.demolab.com/?user=pfillipi" alt="GitHub-streak for pfillipi" /></p>
