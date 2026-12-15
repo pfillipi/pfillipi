@@ -42,7 +42,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pfillipi&label=Profilvisninger&color=0e75b6&style=flat" alt="pfillipi" /> </p>
 
-<p align="left"> <a href="https://twitter.com/vpfillipi" target="blank"><img src="https://img.shields.io/twitter/follow/vpfillipi?logo=x&style=for-the-badge" alt="vpfillipi" /></a> </p>
+<p align="left"> <a href="https://x.com/vpfillipi" target="blank"><img src="https://img.shields.io/badge/Follow-@vpfillipi-000000?logo=x&logoColor=white&style=for-the-badge" alt="vpfillipi" /></a> </p>
 
 - 🌱 For tiden fordyper jeg meg i **Next.js**
 
