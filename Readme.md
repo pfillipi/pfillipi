@@ -46,7 +46,7 @@
 
 - 🌱 For tiden fordyper jeg meg i **Next.js**
 
-- 💬 Spør meg om **TypeScript**
+- 💬 Spør meg om **programvareutvikling**, **prosjektledelse** og **kontinuerlig forbedring**
 
 - 📫 Hvordan kontakte meg: **vpfillipi@gmail.com**
 
