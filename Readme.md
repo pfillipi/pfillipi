@@ -4,7 +4,7 @@
   Heisann, jeg heter Fillipi, bor i Oslo og jeg er <strong>prosjektleder</strong> med utviklerbakgrunn.<br>
 </p>
 <p align="left">Hvordan har du det?</p>
-<p align="left">Jeg har solid erfaring med å bygge dynamiske og skalerbare web- og mobilapplikasjoner med moderne teknologier. Jeg liker å løse komplekse utfordringer med ren kode, godt samarbeid og en effektiv arbeidsflyt.</p>
+<p align="left"><strong>Jeg liker å lage webapper</strong>, helt fra den første ideen til en ferdig løsning som er enkel og nyttig for dem som bruker den. Jeg har solid erfaring med å bygge web- og mobilapplikasjoner med moderne teknologier, og trives best når ren kode og godt samarbeid går hånd i hånd.</p>
 
 <h2>Hovedferdigheter</h2>
 
