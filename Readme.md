@@ -5,6 +5,7 @@
 </p>
 <p align="left">Hvordan har du det?</p>
 <p align="left"><strong>Jeg liker å lage webapper</strong>, helt fra den første ideen til en ferdig løsning som er enkel og nyttig for dem som bruker den. Jeg har solid erfaring med å bygge web- og mobilapplikasjoner med moderne teknologier, og trives best når ren kode og godt samarbeid går hånd i hånd.</p>
+<p align="left">For tiden jobber jeg også med <strong>Swift</strong> og <strong>Xcode</strong>, der jeg lager apper for <strong>iOS</strong> og <strong>Apple Watch</strong>.</p>
 
 <h2>Hovedferdigheter</h2>
 
@@ -21,12 +22,14 @@
   <code><img height="32" src="https://skillicons.dev/icons?i=mysql&theme=light" alt="mysql" title="MySQL"/></code>
   <code><img height="32" src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="postgres" title="PostgreSQL"/></code>
   <code><img height="32" src="https://skillicons.dev/icons?i=docker&theme=light" alt="docker" title="Docker"/></code>
+  <code><img height="32" src="https://skillicons.dev/icons?i=swift&theme=light" alt="Swift" title="Swift (iOS / watchOS)"/></code>
 </p>
 
 <h2>Arbeidsverktøy</h2>
 
 <p>
   <code><img height="32" src="https://skillicons.dev/icons?i=vscode&theme=light" alt="VsCode" title="VS Code"/></code>
+  <code><img height="32" src="https://cdn.simpleicons.org/xcode" alt="Xcode" title="Xcode"/></code>
   <code><img height="32" src="https://skillicons.dev/icons?i=git&theme=light" alt="git" title="Git"/></code>
   <code><img height="32" src="https://skillicons.dev/icons?i=github&theme=light" alt="GitHub" title="GitHub"/></code>
   <code><img height="32" src="https://skillicons.dev/icons?i=figma&theme=light" alt="figma" title="Figma"/></code>
