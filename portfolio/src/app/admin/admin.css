@@ -1,0 +1,100 @@
+.admin {
+  padding-block: 32px 96px;
+}
+.admin h1 {
+  font-size: 2rem;
+}
+.admin h2 {
+  margin: 56px 0 16px;
+  font-size: 1.6rem;
+}
+.admin > header,
+.admin > header nav,
+.admin .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+}
+.admin > header {
+  justify-content: space-between;
+}
+.admin .fields {
+  align-items: flex-end;
+}
+.admin .fields .wide {
+  flex: 1 1 320px;
+}
+.plain {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.notice {
+  max-width: none;
+  margin: 16px 0;
+  padding: 14px 18px;
+  background: var(--pink);
+}
+.request {
+  padding-block: 22px;
+  border-top: 1px solid var(--rule);
+}
+.request[data-new] {
+  border-top: 4px solid var(--ink);
+}
+.request h3 {
+  margin-bottom: 8px;
+}
+.request .row {
+  align-items: flex-end;
+}
+.answer {
+  flex: 1 1 340px;
+  display: grid;
+  gap: 12px;
+}
+.message {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.slot-list {
+  margin-top: 28px;
+}
+.slot-list li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 52px;
+  padding-block: 6px;
+  border-top: 1px solid var(--rule);
+}
+.slot-list li > :first-child {
+  flex: 1;
+}
+.post-form details {
+  border-top: 1px solid var(--rule);
+}
+.post-form summary {
+  padding-block: 12px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.post-form label {
+  margin-bottom: 16px;
+}
+.login {
+  max-width: 380px;
+  margin-top: 12vh;
+}
+.login form {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}

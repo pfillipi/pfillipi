@@ -1,0 +1,26 @@
+name: Portfolio
+
+on:
+  pull_request:
+    paths: ["portfolio/**", ".github/workflows/portfolio.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint, typecheck, test og build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: portfolio
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: portfolio/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
